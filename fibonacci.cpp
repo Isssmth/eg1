@@ -18,6 +18,6 @@ int main()
     int n;
     cout<<"enter N";
     cin>>n;
-    cout<<"fibonacci series until n: ";
+    cout<<"fibonacci series: ";
     fib(n)
 }
